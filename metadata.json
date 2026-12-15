@@ -1,0 +1,8 @@
+{
+  "name": "Realms",
+  "description": "An original pixel-art open-world fantasy RPG with 10 towns, rival kingdoms, Light and Shadow magic, Berserker Fury, hero-to-villain reputation, crafting, tempering, and eight tailed beasts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
